@@ -1,0 +1,4 @@
+# pnpm-workspace.yaml
+allowBuilds:
+  puppeteer: true
+  sharp: true
